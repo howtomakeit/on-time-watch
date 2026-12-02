@@ -1,0 +1,14 @@
+# Your real config contains your calendar's secret ICS links and your
+# workplace coordinates. Never commit it.
+config.json
+
+# The watcher's memory — full of your location history. Never commit it.
+state.json
+state.json.tmp
+
+# Keys and environment files
+.env
+
+# Python noise
+__pycache__/
+*.pyc
